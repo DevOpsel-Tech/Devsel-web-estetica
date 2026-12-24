@@ -39,39 +39,7 @@ La hoja de ruta detallada y los criterios de cada fase están en [`docs/plan-saa
 | **Frontend** | Next.js 16, React 19, TypeScript 5.9 y Tailwind CSS 4 |
 | **Calidad** | Git y GitHub, GitHub Actions: pruebas Laravel contra PostgreSQL y compilación de Next.js |
 | **IA (exploratoria)** | Ollama local; integración desactivada por defecto |
-| **Contenedores** | Archivos de exclusión preparados; Docker aún no está configurado ni validado en este proyecto |
-
-## 🚀 Despliegue en QNAP
-
-La experiencia de despliegue viene de otros proyectos del mismo entorno, pensados para ejecutarse en un **QNAP** y actualizarse solos sin perder datos:
-
-| Herramienta | Uso |
-| --- | --- |
-| **QNAP · Container Station** | Ejecución de servicios en contenedores sobre el NAS |
-| **Docker Compose** | Servicios, redes privadas y volúmenes persistentes |
-| **GitHub Actions** | Pruebas, construcción y publicación de imágenes |
-| **GHCR** | Registro de imágenes versionadas por commit |
-| **Nginx Proxy Manager** | Proxy inverso y certificados HTTPS |
-| **Cron del NAS** | Comprobación y despliegue automático cada 5 minutos |
-| **PostgreSQL · pg_dump / pg_restore** | Copia previa y verificación de los volcados |
-| **Flyway y DBeaver** | Migraciones versionadas y acceso auxiliar a la base de datos |
-
-### Implementado en DevOpsel
-
-- Proyecto Compose independiente con frontend, API y PostgreSQL; migraciones versionadas con Flyway.
-- Imágenes publicadas en GHCR tras superar las pruebas, con reutilización por árbol Git y opción de reconstrucción manual.
-- Actualizador automático cada 5 minutos: compara imágenes, hace `pg_dump` y verifica la copia antes de cambiar la API, no reinicia PostgreSQL y deja `PAUSA` ante un fallo.
-- DBeaver auxiliar aislado con TLS y proxy inverso para consultas controladas.
-
-### Implementado en Devsel-Trivia
-
-- Workflow que construye y publica las imágenes de backend y frontend en GHCR, etiquetadas por commit, con etiquetas OCI `org.opencontainers.image.revision` para detectar la revisión exacta.
-- Actualizador automático cada 5 minutos: detecta commits nuevos en `main`, genera y verifica un backup del backend, recrea solo backend y frontend, conserva PostgreSQL y DBeaver, deja `PAUSA` si algo falla y recarga Nginx Proxy Manager.
-- Flujo probado de extremo a extremo con un commit real en `main`.
-
-### Este proyecto
-
-Aún no tiene despliegue ni imágenes Docker configuradas; el CI ya ejecuta pruebas y compilación. El despliegue se incorporará más adelante con el mismo enfoque de copias verificadas y actualización controlada.
+| **Contenedores** | Archivos de exclusión preparados; Docker aún no está configurado ni validado |
 
 ## 🧭 Cómo avanza
 
