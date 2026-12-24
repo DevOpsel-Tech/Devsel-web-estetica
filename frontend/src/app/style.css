@@ -1,0 +1,12 @@
+@layer theme, base, site, components, utilities;
+@import "tailwindcss";
+@import "./public-site.css" layer(site);
+@import "./client-booking.css" layer(site);
+
+@theme {
+  --color-cream: #faf8f5;
+  --color-sage: #ede5dc;
+  --color-forest: #3f5f53;
+  --color-olive: #819589;
+  --color-ink: #292d2b;
+}

@@ -1,0 +1,17 @@
+.git
+.github
+.ollama-models
+.legacy-backup-*.zip
+**/.env
+**/.env.*
+!**/.env.example
+**/node_modules
+**/vendor
+**/.next
+**/storage/logs
+**/storage/framework/cache
+**/storage/framework/sessions
+**/storage/framework/views
+**/database/*.sqlite
+**/database/*.sqlite-*
+**/*.log

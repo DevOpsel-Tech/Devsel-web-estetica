@@ -1,0 +1,51 @@
+# =====================================================================
+# Archivos que no deben versionarse
+# =====================================================================
+
+# Entorno
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+
+# Contenido subido por los usuarios: se conservan los .htaccess,
+# el resto de archivos no se versiona (las imágenes existentes ya están
+# en el repositorio y siguen rastreadas).
+uploads/**
+!uploads/.htaccess
+!uploads/**/
+!uploads/**/.htaccess
+
+# Volcados y copias de seguridad
+*_backup.sql
+*-backup.sql
+*-dump.sql
+*.bak
+*.backup
+
+# Temporales y caché
+*.tmp
+*.cache
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Dependencias (si se añaden en el futuro)
+/vendor/
+/node_modules/
+
+# Copia local privada de la aplicaci�n anterior
+/.legacy-backup-*.zip
+/.ollama-models/
