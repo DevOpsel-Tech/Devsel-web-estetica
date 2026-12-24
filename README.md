@@ -3,7 +3,7 @@
 > **Una mirada abierta a un proyecto en construcción.**
 > Web, gestión y atención con IA para centros de belleza. Sin prisa, con pruebas y con un horizonte claro.
 
-Este repositorio está abierto para curiosos: aquí puedes ver cómo se está construyendo una plataforma pensada para que cada peluquería o centro de estética tenga su propia web, su panel de gestión y, más adelante, un asistente que ayude a sus clientes.
+Este repositorio está abierto para que cualquiera pueda ver cómo se está construyendo una plataforma pensada para que cada peluquería o centro de estética tenga su propia web, su panel de gestión y, más adelante, un asistente que ayude a sus clientes.
 
 **Estado:** proyecto personal en desarrollo activo. Todavía no está listo para uso en producción ni para varios centros reales.
 
@@ -102,7 +102,7 @@ cd frontend && npm run build
 
 El flujo de GitHub Actions ejecuta las pruebas del backend contra PostgreSQL y compila Next.js. No despliega ni aplica migraciones a producción.
 
-## 🔍 Para fisgones
+## 🔍 Notas sobre el repositorio
 
 - No hay credenciales reales ni datos personales en el repositorio; los ejemplos y pruebas usan valores locales o ficticios.
 - La aplicación PHP anterior se retiró de la raíz y se conserva en una copia local privada fuera de Git.
