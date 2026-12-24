@@ -34,7 +34,8 @@ La hoja de ruta detallada y los criterios de cada fase están en [`docs/plan-saa
 
 | Capa | Herramientas |
 | --- | --- |
-| **Backend** | PHP 8.3, Laravel 13, PostgreSQL, Eloquent, sesiones con cookies y CSRF, OpenAPI con Scramble, PHPUnit 12 y Pint |
+| **Backend** | PHP 8.3, Laravel 13, PostgreSQL, Eloquent, sesiones con cookies y CSRF, OpenAPI con Scramble, Scalar y Swagger, PHPUnit 12 y Pint |
+| **Bases de datos** | SGBD: PostgreSQL · PL/pgSQL (pgAdmin 4) · MariaDB · SQL (MySQL Workbench · DBeaver) |
 | **Frontend** | Next.js 16, React 19, TypeScript 5.9 y Tailwind CSS 4 |
 | **Calidad** | Git y GitHub, GitHub Actions: pruebas Laravel contra PostgreSQL y compilación de Next.js |
 | **IA (exploratoria)** | Ollama local; integración desactivada por defecto |
